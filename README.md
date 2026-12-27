@@ -1,3 +1,9 @@
+# Heavy Tails & Black Swans
+
+On Monday, 19 October 1987, the S&P 500 lost 20.5% in a single session, the largest one-day percentage fall in US stock market history and about 1.6 times the worst day previously on record. The crash did not reveal extraordinary bad luck but a flawed model: financial returns have heavy tails, and extreme “black swan” events occur far more often than a Gaussian model allows.
+
+This report examines why standard forecasting models underestimate such events. Using daily S&P 500 returns around 1987, we compare models with Normal, Student-t and extreme-value tails, and with constant or time-varying volatility, on their one-day-ahead 1% Value-at-Risk forecasts.
+
 # Black Monday 1987: one-day 1% VaR backtest
 
 **Contributors.** Minttu Mannerkoski, Timothée Pommier, Isabella Raevel, Satyam Singh, Camille Valat.
